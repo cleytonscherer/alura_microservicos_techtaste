@@ -1,0 +1,9 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="service-registry" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="br.com.techtaste.service_registry.ServiceRegistryApplication" />
+    <module name="service-registry" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
